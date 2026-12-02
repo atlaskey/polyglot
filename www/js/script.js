@@ -494,7 +494,10 @@ class page {
         "es sofort hoch gegangen": "er sofort hochgegangen",
         "bzw kurz nach acht": "beziehungsweise kurz nach acht",
         "Aufgabe aus versehen": "Aufgabe ausersehen",
-        "gemüsepreise sind gleich geblieben": "Gemüsepreise sind gleichgeblieben"
+        "gemüsepreise sind gleich geblieben": "Gemüsepreise sind gleichgeblieben",
+        "2 m lang": "zwei Meter lang",
+        "über antwortet den Gefangenen": "überantwortet den Gefangenen",
+        "5 km Laufen": "fünf Kilometer laufen"
       };
 
       for (const [key, value] of Object.entries(map)) {

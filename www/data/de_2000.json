@@ -1183,9 +1183,9 @@
       "hi": ""
     },
     "sentence": {
-      "text": "Die Schauspielerin *schließt* ihren Schmuck *ein*.",
+      "text": "Er hat die wichtigen Dokumente im Safe *eingeschlossen*.",
       "translations": {
-        "ru": "Актриса включает свои украшения.",
+        "ru": "Он запер важные документы в сейфе.",
         "zh": "",
         "es": "",
         "fr": "",
@@ -1755,9 +1755,9 @@
       "hi": ""
     },
     "sentence": {
-      "text": "Der Kaufmann *bietet* Kartoffeln *an*.",
+      "text": "Darf ich Ihnen einen Kaffee anbieten?",
       "translations": {
-        "ru": "Продавец угощает картофелем.",
+        "ru": "Могу я предложить Вам кофе?",
         "zh": "",
         "es": "",
         "fr": "",
@@ -2847,9 +2847,9 @@
       "hi": ""
     },
     "sentence": {
-      "text": "Der Weg *stieg* langsam *an*.",
+      "text": "Hinter dem Dorf *steigt* die Straße steil *an*.",
       "translations": {
-        "ru": "Путь медленно поднимался.",
+        "ru": "За деревней дорога круто поднимается вверх.",
         "zh": "",
         "es": "",
         "fr": "",
@@ -11557,7 +11557,7 @@
       "hi": ""
     },
     "sentence": {
-      "text": "Der Inhaber dieser Firma ist im vorigen Jahr verstorben.",
+      "text": "Der Inhaber dieser Firma ist im vorigen Jahr *verstorben*.",
       "translations": {
         "ru": "Владелец этой компании умер в прошлом году.",
         "zh": "",
@@ -15899,9 +15899,9 @@
       "hi": ""
     },
     "sentence": {
-      "text": "Er lernt, indem er viel übt.",
+      "text": "Man lernt eine Sprache am besten, indem man viel spricht.",
       "translations": {
-        "ru": "Он учится, практикуясь много.",
+        "ru": "Лучше всего учишь язык, когда много говоришь.",
         "zh": "",
         "es": "",
         "fr": "",
@@ -20657,9 +20657,9 @@
       "hi": ""
     },
     "sentence": {
-      "text": "Allmählich *verklang* das Läuten der Glocken.",
+      "text": "Sein Lachen *verklang* langsam im Flur.",
       "translations": {
-        "ru": "Постепенно колокольный звон стих.",
+        "ru": "Его смех медленно затих в коридоре.",
         "zh": "",
         "es": "",
         "fr": "",
