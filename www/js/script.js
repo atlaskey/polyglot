@@ -497,7 +497,13 @@ class page {
         "gemüsepreise sind gleich geblieben": "Gemüsepreise sind gleichgeblieben",
         "2 m lang": "zwei Meter lang",
         "über antwortet den Gefangenen": "überantwortet den Gefangenen",
-        "5 km Laufen": "fünf Kilometer laufen"
+        "5 km Laufen": "fünf Kilometer laufen",
+        "Diplomat wurde abgerufen": "Diplomat wurde abberufen",
+        "die Datei zu schicken": "die Datei zuschicken",
+        "durch stieß die Front": "durchstieß die Front",
+        "Erschlug mit der Frau zu": "Er schlug mit der Frau zu",
+        "wieder lieb gewinnen": "wieder liebgewinnen",
+        "Zu Hause fühle": "Zuhause fühle"
       };
 
       for (const [key, value] of Object.entries(map)) {

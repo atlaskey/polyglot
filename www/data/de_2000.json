@@ -3029,9 +3029,9 @@
       "hi": ""
     },
     "sentence": {
-      "text": "Die Wanderer haben sich verstiegen.",
+      "text": "Er hatte sich in den Bergen *verstiegen* und musste gerettet werden.",
       "translations": {
-        "ru": "Туристов стало больше.",
+        "ru": "Он забрался в горах слишком высоко и его пришлось спасать.",
         "zh": "",
         "es": "",
         "fr": "",
@@ -7111,9 +7111,9 @@
       "hi": ""
     },
     "sentence": {
-      "text": "In der Unterhaltung *trat* eine Pause *ein*.",
+      "text": "Bitte *treten* Sie *ein*!",
       "translations": {
-        "ru": "В разговоре была пауза.",
+        "ru": "Пожалуйста, входите!",
         "zh": "",
         "es": "",
         "fr": "",
@@ -12209,7 +12209,7 @@
     "sentence": {
       "text": "Der Knecht *wirft* dem Pferd Hafer *vor*.",
       "translations": {
-        "ru": "Батрак бросает в лошадь овес.",
+        "ru": "Батрак бросает лошади овес.",
         "zh": "",
         "es": "",
         "fr": "",
@@ -13065,9 +13065,9 @@
       "hi": ""
     },
     "sentence": {
-      "text": "Das Bild *hing* an dem Nagel.",
+      "text": "Das Bild *hängt* an dem Nagel.",
       "translations": {
-        "ru": "Картина висела на стене.",
+        "ru": "Картина висит на гвозде.",
         "zh": "",
         "es": "",
         "fr": "",
@@ -13169,9 +13169,9 @@
       "hi": ""
     },
     "sentence": {
-      "text": "Ich *hängte* einfach *ein*.",
+      "text": "Er legte auf und *hängte* den Hörer *ein*.",
       "translations": {
-        "ru": "Я просто повесил трубку.",
+        "ru": "Он закончил разговор и повесил трубку.",
         "zh": "",
         "es": "",
         "fr": "",
@@ -13559,7 +13559,7 @@
       "hi": ""
     },
     "sentence": {
-      "text": "Die Helfer verteilten Essen an die Bedürftigen.",
+      "text": "Die Helfer *verteilten* Essen an die Bedürftigen.",
       "translations": {
         "ru": "Волонтеры раздавали еду нуждающимся.",
         "zh": "",
@@ -16237,9 +16237,9 @@
       "hi": ""
     },
     "sentence": {
-      "text": "*Pass* auf die Kinder *auf*!",
+      "text": "Im Unterricht muss man gut aufpassen.",
       "translations": {
-        "ru": "Присмотри за детьми!",
+        "ru": "На уроке нужно внимательно слушать.",
         "zh": "",
         "es": "",
         "fr": "",
@@ -17265,7 +17265,7 @@
   },
   {
     "id": 1665,
-    "word": "das Prizip",
+    "word": "das Prinzip",
     "transcription": "",
     "translations": {
       "ru": "принцип",
@@ -20359,7 +20359,7 @@
   },
   {
     "id": 1784,
-    "word": "die Redion",
+    "word": "die Region",
     "transcription": "",
     "translations": {
       "ru": "регион",
@@ -22702,7 +22702,7 @@
     "word": "anstoßen",
     "transcription": "",
     "translations": {
-      "ru": "ударить о что-то",
+      "ru": "случайно задеть, шепелявить",
       "zh": "",
       "es": "",
       "fr": "",
@@ -22713,7 +22713,7 @@
     "sentence": {
       "text": "Der Junge *stößt* mit der Zunge *an*.",
       "translations": {
-        "ru": "Мальчик подталкивает языком.",
+        "ru": "Мальчик шепелявит.",
         "zh": "",
         "es": "",
         "fr": "",
@@ -25285,9 +25285,9 @@
       "hi": ""
     },
     "sentence": {
-      "text": "Der Zeitpunkt des Treffens ist 10 Uhr.",
+      "text": "Der Zeitpunkt des Treffens ist zehn Uhr.",
       "translations": {
-        "ru": "Время встречи — 10 часов.",
+        "ru": "Время встречи - десять часов.",
         "zh": "",
         "es": "",
         "fr": "",
