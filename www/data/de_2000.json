@@ -1625,9 +1625,9 @@
       "hi": ""
     },
     "sentence": {
-      "text": "Ich *fühle* mit dir *mit*.",
+      "text": "Wir *fühlen* in dieser schweren Zeit alle *mit* euch.",
       "translations": {
-        "ru": "Я сочувствую тебе.",
+        "ru": "В это трудное время мы все сопереживаем вам.",
         "zh": "",
         "es": "",
         "fr": "",
@@ -1677,9 +1677,9 @@
       "hi": ""
     },
     "sentence": {
-      "text": "Er *fühlt* vorsichtig *vor*.",
+      "text": "Kannst du mal bei Anna vorfühlen, was sie sich zum Geburtstag wünscht?",
       "translations": {
-        "ru": "Он осторожно ощупывает.",
+        "ru": "Можешь аккуратно разведать у Анны, что она хочет на день рождения?",
         "zh": "",
         "es": "",
         "fr": "",
@@ -19955,9 +19955,9 @@
       "hi": ""
     },
     "sentence": {
-      "text": "Mein Konurent hat mein Pläne hintertrieben.",
+      "text": "Mein Konkurrent hat meine Pläne hintertrieben.",
       "translations": {
-        "ru": "Мой Конурент сорвал мои планы.",
+        "ru": "Мой конкурент сорвал мои планы.",
         "zh": "",
         "es": "",
         "fr": "",
@@ -20553,7 +20553,7 @@
       "hi": ""
     },
     "sentence": {
-      "text": "Das Fieber *kligt ab*.",
+      "text": "Das Fieber *klingt ab*.",
       "translations": {
         "ru": "Лихорадка спадает.",
         "zh": "",
@@ -23257,7 +23257,7 @@
       "hi": ""
     },
     "sentence": {
-      "text": "Der geschäftsmann hat einen Schaden *erlitten*.",
+      "text": "Der Geschäftsmann hat einen Schaden *erlitten*.",
       "translations": {
         "ru": "Предпринимателю нанесен ущерб.",
         "zh": "",
@@ -25909,9 +25909,9 @@
       "hi": ""
     },
     "sentence": {
-      "text": "Es sind ungefähr 50 Leute gekommen.",
+      "text": "Es sind ungefähr fünfzig Leute gekommen.",
       "translations": {
-        "ru": "Пришло примерно 50 человек.",
+        "ru": "Пришло примерно пятьдесят человек.",
         "zh": "",
         "es": "",
         "fr": "",

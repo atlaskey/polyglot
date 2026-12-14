@@ -503,7 +503,11 @@ class page {
         "durch stieß die Front": "durchstieß die Front",
         "Erschlug mit der Frau zu": "Er schlug mit der Frau zu",
         "wieder lieb gewinnen": "wieder liebgewinnen",
-        "Zu Hause fühle": "Zuhause fühle"
+        "Zu Hause fühle": "Zuhause fühle",
+        "aufmerksam zu hören": "aufmerksam zuhörten",
+        "so dass er erfolgreich": "sodass er erfolgreich",
+        "Erholt das Buch": "Er holt das Buch",
+        "behalten wir uns mit Kerzen": "behalfen wir uns mit Kerzen"
       };
 
       for (const [key, value] of Object.entries(map)) {
