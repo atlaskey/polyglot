@@ -65,7 +65,7 @@
       "hi": ""
     },
     "sentence": {
-      "text": "We wohnen in Berlin.",
+      "text": "Wir wohnen in Berlin.",
       "translations": {
         "ru": "Мы живем в Берлине.",
         "zh": "",
@@ -6227,7 +6227,7 @@
       "hi": ""
     },
     "sentence": {
-      "text": "Dir Kur hat *angeschlagen*.",
+      "text": "Die Kur hat *angeschlagen*.",
       "translations": {
         "ru": "Лекарство подействовало.",
         "zh": "",
@@ -8801,7 +8801,7 @@
       "hi": ""
     },
     "sentence": {
-      "text": "*Vergiß* mich nich!",
+      "text": "*Vergiss* mich nich!",
       "translations": {
         "ru": "Не забывай меня!",
         "zh": "",
@@ -8945,7 +8945,7 @@
   },
   {
     "id": 1345,
-    "word": "beispielweise",
+    "word": "beispielsweise",
     "transcription": "",
     "translations": {
       "ru": "например",
@@ -17953,7 +17953,7 @@
       "hi": ""
     },
     "sentence": {
-      "text": "Die Kinder zertrennten das Papier in Stücke.",
+      "text": "Die Kinder *zertrennten* das Papier in Stücke.",
       "translations": {
         "ru": "Дети разорвали бумагу на куски.",
         "zh": "",
@@ -22789,7 +22789,7 @@
       "hi": ""
     },
     "sentence": {
-      "text": "Wir mußten die Tür einstoßen.",
+      "text": "Wir mussten die Tür einstoßen.",
       "translations": {
         "ru": "Пришлось выломать дверь.",
         "zh": "",
@@ -22815,7 +22815,7 @@
       "hi": ""
     },
     "sentence": {
-      "text": "Der Vter hat seinen Sohn verstoßen.",
+      "text": "Der Vater hat seinen Sohn verstoßen.",
       "translations": {
         "ru": "Отец изгнал сына.",
         "zh": "",
@@ -24597,7 +24597,7 @@
   },
   {
     "id": 1947,
-    "word": "die Hälfe",
+    "word": "die Hälfte",
     "transcription": "",
     "translations": {
       "ru": "половина",

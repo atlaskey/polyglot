@@ -449,7 +449,7 @@ class page {
         " 70 ": " siebzig ",
         " 80 ": " achtzig ",
         " 90 ": " neunzig ",
-        " 100 ": " einhundert ",
+        " 100 ": " hundert ",
         "an Heim": "anheim",
         "Lehrerin überlass" : "Lehrerin überlas",
         "€": "Euro",
@@ -507,7 +507,11 @@ class page {
         "aufmerksam zu hören": "aufmerksam zuhörten",
         "so dass er erfolgreich": "sodass er erfolgreich",
         "Erholt das Buch": "Er holt das Buch",
-        "behalten wir uns mit Kerzen": "behalfen wir uns mit Kerzen"
+        "behalten wir uns mit Kerzen": "behalfen wir uns mit Kerzen",
+        "Hier ist man gut": "Hier isst man gut",
+        "ließ sich breit schlagen": "ließ sich breitschlagen",
+        "Gemeindevorstand wie der rief": "Gemeindevorstand widerrief",
+        "Internet Zugang": "Internetzugang"
       };
 
       for (const [key, value] of Object.entries(map)) {
