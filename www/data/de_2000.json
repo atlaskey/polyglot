@@ -2951,7 +2951,7 @@
       "hi": ""
     },
     "sentence": {
-      "text": "Der Einbrecher ist durch das Fenster eingestiegen.",
+      "text": "Der Einbrecher ist durch das Fenster *eingestiegen*.",
       "translations": {
         "ru": "Грабитель проник через окно.",
         "zh": "",
@@ -4277,9 +4277,9 @@
       "hi": ""
     },
     "sentence": {
-      "text": "Er ist zwanzig-jährig.",
+      "text": "Er ist 20-jährig.",
       "translations": {
-        "ru": "Ему двадцать лет.",
+        "ru": "Ему 20 лет.",
         "zh": "",
         "es": "",
         "fr": "",
@@ -7217,7 +7217,7 @@
     "sentence": {
       "text": "Der Spaziergänger *zertrat* einen Käfer.",
       "translations": {
-        "ru": "Ходунок затоптал жука.",
+        "ru": "Прохожий затоптал жука.",
         "zh": "",
         "es": "",
         "fr": "",
@@ -8801,7 +8801,7 @@
       "hi": ""
     },
     "sentence": {
-      "text": "*Vergiss* mich nich!",
+      "text": "*Vergiss* mich nicht!",
       "translations": {
         "ru": "Не забывай меня!",
         "zh": "",
@@ -11999,9 +11999,9 @@
       "hi": ""
     },
     "sentence": {
-      "text": "Man hat das Haus *beworfen*.",
+      "text": "Man hat das Haus mit Eiern *beworfen*.",
       "translations": {
-        "ru": "В дом бросили.",
+        "ru": "Дом забросали яйцами.",
         "zh": "",
         "es": "",
         "fr": "",
@@ -13689,9 +13689,9 @@
       "hi": ""
     },
     "sentence": {
-      "text": "Der Streit *dauert* noch lange *an*.",
+      "text": "Der Regen wird wohl noch bis morgen andauern.",
       "translations": {
-        "ru": "Ссора ещё долго продолжается.",
+        "ru": "Дождь, пожалуй, продлится ещё до завтра.",
         "zh": "",
         "es": "",
         "fr": "",
@@ -17019,7 +17019,7 @@
     "sentence": {
       "text": "*Überschlafe* die Sache!",
       "translations": {
-        "ru": "Проспать дело!",
+        "ru": "Переспи с этой мыслью!",
         "zh": "",
         "es": "",
         "fr": "",
@@ -20475,7 +20475,7 @@
       "hi": ""
     },
     "sentence": {
-      "text": "Wir haben ein neues Cafe *entdeckt*.",
+      "text": "Wir haben ein neues Café *entdeckt*.",
       "translations": {
         "ru": "Мы открыли новое кафе.",
         "zh": "",
@@ -21035,7 +21035,7 @@
   },
   {
     "id": 1810,
-    "word": "unabhänging",
+    "word": "unabhängig",
     "transcription": "",
     "translations": {
       "ru": "независимый",
@@ -22087,9 +22087,9 @@
       "hi": ""
     },
     "sentence": {
-      "text": "Wir *fliegen* Frankfurt *an*.",
+      "text": "Das Flugzeug *fliegt* gerade den Flughafen München *an*.",
       "translations": {
-        "ru": "Мы прилетели во Франкфурт.",
+        "ru": "Самолёт как раз заходит на посадку в аэропорт Мюнхена.",
         "zh": "",
         "es": "",
         "fr": "",

@@ -511,7 +511,9 @@ class page {
         "Hier ist man gut": "Hier isst man gut",
         "ließ sich breit schlagen": "ließ sich breitschlagen",
         "Gemeindevorstand wie der rief": "Gemeindevorstand widerrief",
-        "Internet Zugang": "Internetzugang"
+        "Internet Zugang": "Internetzugang",
+        "Über schlafe die Sache": "Überschlafe die Sache",
+        "Radio an drehen": "Radio andrehen"
       };
 
       for (const [key, value] of Object.entries(map)) {
