@@ -767,9 +767,9 @@
       "hi": ""
     },
     "sentence": {
-      "text": "Der Wasserhahn tropft. Dem ist doch leicht *abzuhelfen*.",
+      "text": "Das *hilft* der Sache leider nicht *ab*.",
       "translations": {
-        "ru": "Подтекает кран. Это легко исправить.",
+        "ru": "Это, к сожалению, делу не поможет.",
         "zh": "",
         "es": "",
         "fr": "",
@@ -8047,7 +8047,7 @@
       "hi": ""
     },
     "sentence": {
-      "text": "Die gesamt Situation ist schwierig.",
+      "text": "Die Gesamtsituation ist schwierig.",
       "translations": {
         "ru": "Ситуация в целом сложная.",
         "zh": "",
@@ -11089,9 +11089,9 @@
       "hi": ""
     },
     "sentence": {
-      "text": "Es ist normal, sich zu irren.",
+      "text": "Das ist ganz normal.",
       "translations": {
-        "ru": "Это нормально - ошибаться.",
+        "ru": "Это совершенно нормально.",
         "zh": "",
         "es": "",
         "fr": "",
@@ -12935,9 +12935,9 @@
       "hi": ""
     },
     "sentence": {
-      "text": "Die Kirche wurde im 18. Jahrhundert *erbaut*.",
+      "text": "Wann wurde das Schloss erbaut?",
       "translations": {
-        "ru": "Церковь была построена в XVIII веке.",
+        "ru": "Когда был построен этот замок?",
         "zh": "",
         "es": "",
         "fr": "",
@@ -13091,9 +13091,9 @@
       "hi": ""
     },
     "sentence": {
-      "text": "Der Chauffeur *hängte* den Anhänger *ab*.",
+      "text": "Das *hängt* vom Wetter *ab*.",
       "translations": {
-        "ru": "Шофер отцепил прицеп.",
+        "ru": "Это зависит от погоды.",
         "zh": "",
         "es": "",
         "fr": "",
@@ -13117,9 +13117,9 @@
       "hi": ""
     },
     "sentence": {
-      "text": "Die Bilder der Sängerin *hingen* bei dem Photographen *aus*.",
+      "text": "Wir haben eine Anzeige im Supermarkt *ausgehängt*.",
       "translations": {
-        "ru": "Фотографии певца была вывешена на пороге фотографа.",
+        "ru": "Мы повесили объявление в супермаркете.",
         "zh": "",
         "es": "",
         "fr": "",
@@ -13533,9 +13533,9 @@
       "hi": ""
     },
     "sentence": {
-      "text": "Er *teilte* uns die Neuigkeiten *mit*.",
+      "text": "Ich möchte Ihnen etwas Wichtiges mitteilen.",
       "translations": {
-        "ru": "Он сообщил нам новости.",
+        "ru": "Я хочу сообщить Вам кое-что важное.",
         "zh": "",
         "es": "",
         "fr": "",
@@ -18343,9 +18343,9 @@
       "hi": ""
     },
     "sentence": {
-      "text": "Ich esse meistens um 19 Uhr.",
+      "text": "Ich esse meistens um neunzehn Uhr.",
       "translations": {
-        "ru": "Обычно я ем в 19 часов.",
+        "ru": "Обычно я ем в девятнадцать часов.",
         "zh": "",
         "es": "",
         "fr": "",
@@ -19983,7 +19983,7 @@
     "sentence": {
       "text": "Mein Partner *treibt* gern *quer*.",
       "translations": {
-        "ru": "Мой партнер любит водить машину по доске.",
+        "ru": "Мой партнёр любит всё делать поперёк.",
         "zh": "",
         "es": "",
         "fr": "",
@@ -20579,9 +20579,9 @@
       "hi": ""
     },
     "sentence": {
-      "text": "Diese Melodie *klingt* an eine andere *an*.",
+      "text": "In seiner Stimme *klingt* leichte Kritik *an*.",
       "translations": {
-        "ru": "Эта мелодия напоминает другую.",
+        "ru": "В его голосе слышится лёгкая критика.",
         "zh": "",
         "es": "",
         "fr": "",
@@ -22555,9 +22555,9 @@
       "hi": ""
     },
     "sentence": {
-      "text": "Zu Ende seiner Rede *hob* der Redner die wichtigsten Punkte noch ein mal *hervor*.",
+      "text": "Ich möchte diesen Punkt besonders hervorheben.",
       "translations": {
-        "ru": "В конце своего выступления спикер еще раз подчеркнул самые важные моменты.",
+        "ru": "Я хочу особенно выделить этот пункт.",
         "zh": "",
         "es": "",
         "fr": "",

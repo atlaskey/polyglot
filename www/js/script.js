@@ -513,7 +513,8 @@ class page {
         "Gemeindevorstand wie der rief": "Gemeindevorstand widerrief",
         "Internet Zugang": "Internetzugang",
         "Über schlafe die Sache": "Überschlafe die Sache",
-        "Radio an drehen": "Radio andrehen"
+        "Radio an drehen": "Radio andrehen",
+        "Angebot näher treten": "Angebot nähertreten"
       };
 
       for (const [key, value] of Object.entries(map)) {
